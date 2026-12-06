@@ -4,6 +4,12 @@ Ritmo Perfetto è un prototipo di blog divulgativo in italiano su cuore, prevenz
 
 [Apri la demo su Vercel](https://ritmo-perfetto.vercel.app/)
 
+## Stato e contributo
+
+Ho sviluppato il prototipo e riorganizzato i contenuti del blog originale in pagine tematiche e schede navigabili.
+
+La demo è online; la revisione dei contenuti sanitari è ancora da completare.
+
 ## Tecnologie
 
 - React e TypeScript per l’interfaccia.
