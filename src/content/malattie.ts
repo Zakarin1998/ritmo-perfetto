@@ -17,7 +17,7 @@ export const diseases: Disease[] = [
     name: 'Ictus',
     short: 'Ictus',
     summary:
-      'L’ictus è un’emergenza medica che richiede un trattamento immediato. Se pensi di avere un ictus, o di riconoscerlo in chi ti sta accanto, chiama il 112 o recati al pronto soccorso più vicino.',
+      'L’ictus è un’emergenza medica. Se sospetti un ictus, in te o in un’altra persona, chiama subito il 112 o il 118.',
     caption:
       'Un coagulo blocca un’arteria del cervello: la zona che sta oltre l’ostruzione resta senza sangue.',
     emergency:
@@ -30,8 +30,8 @@ export const diseases: Disease[] = [
           {
             kind: 'list',
             items: [
-              'Chiamare il 112 o recarsi al pronto soccorso più vicino: più velocemente ricevi un trattamento, maggiori sono le tue possibilità di un recupero completo.',
-              'Non guidare da soli: se pensi di avere un ictus, chiedi a qualcuno di accompagnarti in ospedale oppure chiama un taxi o un’ambulanza.',
+              'Chiama subito il 112 o il 118 e segui le indicazioni dell’operatore.',
+              'Non andare al pronto soccorso con mezzi propri: attendi i soccorsi.',
               'Fornire al medico quante più informazioni possibili: se sei in grado, informa il medico dei tuoi sintomi, di quando sono iniziati e di eventuali condizioni mediche preesistenti o farmaci che stai assumendo.',
               'Segui le istruzioni del medico: il trattamento per l’ictus dipenderà dalla gravità della condizione, ma può includere farmaci per dissolvere i coaguli di sangue, angioplastica o intervento chirurgico a cervello aperto.',
             ],
