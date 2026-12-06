@@ -8,6 +8,7 @@ import { Fumo } from './pages/Fumo';
 import { Intro } from './pages/Intro';
 import { Malattia } from './pages/Malattia';
 import { Malattie } from './pages/Malattie';
+import { PrivacyDraft } from './pages/PrivacyDraft';
 import { href, useRoute } from './router';
 
 const pages: Record<string, ComponentType> = {
@@ -15,6 +16,8 @@ const pages: Record<string, ComponentType> = {
   '/cuore': Cuore,
   '/malattie': Malattie,
   '/fumo': Fumo,
+  // La bozza non è disponibile nelle build pubbliche.
+  ...(import.meta.env.DEV ? { '/privacy': PrivacyDraft } : {}),
 };
 
 function NotFound() {

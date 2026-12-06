@@ -62,6 +62,13 @@ export function Layout({ path, children }: { path: string; children: ReactNode }
                   <a href={href(item.path)}>{item.label}</a>
                 </li>
               ))}
+              {import.meta.env.DEV && (
+                <li>
+                  <a href={href('/privacy')} aria-current={path === '/privacy' ? 'page' : undefined}>
+                    Privacy (bozza)
+                  </a>
+                </li>
+              )}
             </ul>
           </nav>
 

@@ -23,6 +23,13 @@ Nei file esaminati non risultano account, commenti, newsletter, pagamenti né mo
 - [ ] Ripetere la verifica in un profilo browser pulito sulle principali pagine e sul deploy di produzione: rete, cookie e storage; ricontrollare dopo l'eventuale adozione di font locali.
 - [ ] Pubblicare una pagina Privacy accessibile dal footer, in linguaggio semplice, con le informazioni applicabili dell'art. 13 GDPR, inclusi diritti e reclamo al Garante. Non aggiungere un banner generico: valutarlo se ci sono strumenti soggetti a consenso. Separare questa informativa da eventuali condizioni d'uso.
 
+## Anteprima della bozza
+
+Avviare `npm run dev` e aprire `/#/privacy`, oppure usare il link **Privacy (bozza)**
+nel footer. Pagina e link sono attivi solo in modalità sviluppo Vite: le build di
+produzione non li includono. Prima di abilitarli per tutti, completare i punti
+della checklist sopra e rivedere il testo della pagina.
+
 ## Riferimenti
 
 - [GDPR, artt. 4, 12 e 13](https://eur-lex.europa.eu/legal-content/IT/TXT/?uri=CELEX%3A32016R0679)
